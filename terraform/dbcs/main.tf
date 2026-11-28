@@ -26,7 +26,7 @@ resource "oci_database_db_system" "dbcs_db" {
   db_home {
     #create_async = <<Optional value not found in discovery>>
     database {
-      admin_password = "Nevi#Nihaan#0712" #Required attribute not found in discovery, placeholder value set to avoid plan failure
+      admin_password = "XXXXXXXXXX" #Required attribute not found in discovery, placeholder value set to avoid plan failure
       character_set  = var.character_set
       db_backup_config {
         auto_backup_enabled = "true"
